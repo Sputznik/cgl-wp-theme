@@ -7,7 +7,7 @@
 get_header();
 ?>
 
-<div id="content" class="games-archive">
+<div id="content" class="container games-archive">
 
     <!-- Page Hero -->
     <section class="page-hero">

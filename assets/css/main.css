@@ -165,3 +165,6 @@ div#bs-example-navbar-collapse-1 {
   margin-left: calc(50% - 50vw);
   margin-right: calc(50% - 49.45vw);
 }
+.post-type-archive-games {
+  background: var(--ink);
+}
