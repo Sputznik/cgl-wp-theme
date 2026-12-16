@@ -7,7 +7,7 @@
 get_header();
 ?>
 
-<div id="content" class="container-fluids single-game-page">
+<div id="content" class="container single-game-page">
 
     <?php if ( have_posts() ) : while ( have_posts() ) : the_post(); ?>
 
@@ -69,32 +69,6 @@ get_header();
             <section class="game-hero">
 
                 <div class="hero-text">
-
-                    <!-- Domain Tag -->
-                    <?php
-                    $domain_labels = array();
-
-                    if ( $primary_category ) {
-                        $domain_labels[] = $primary_category->name;
-                    }
-
-                    if ( ! empty( $tags ) && ! is_wp_error( $tags ) ) {
-                        foreach ( array_slice( $tags, 0, 2 ) as $tag ) {
-                            $domain_labels[] = $tag->name;
-                        }
-                    }
-                    ?>
-
-                    <?php if ( ! empty( $domain_labels ) ) : ?>
-
-                        <div class="domain-tag">
-                            <span class="domain-dot"></span>
-                            <?php echo esc_html( implode( ' · ', $domain_labels ) ); ?>
-                        </div>
-
-                    <?php endif; ?>
-
-
                     <!-- Game Title -->
                     <h1 class="game-title">
                         <?php the_title(); ?>
@@ -226,7 +200,8 @@ get_header();
             </div>
 
             <!-- Related Content -->
-            <div style="background: <?php echo esc_attr( $category_color ); ?>;">
+            <!-- <div style="background: <?php echo esc_attr( $category_color ); ?>;" class="stretch-full"> -->
+            <div style="background: var(--ink);" class="stretch-full">
                 <?php
                     get_template_part(
                         'partials/post/related-posts',
